@@ -1,0 +1,12 @@
+# Documentation and build artifacts
+doc/
+build/
+
+# KiCad local settings, locks, history and auto-saves
+*.kicad_prl
+*.lck
+.history/
+*-backups/
+_autosave-*
+_autosave*/
+*~

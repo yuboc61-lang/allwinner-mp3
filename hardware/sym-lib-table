@@ -1,0 +1,3 @@
+(sym_lib_table (version 7)(lib (name "Allwinner")(type "KiCad")(uri "${KIPRJMOD}/Allwinner.kicad_sym")(options "")(descr "Allwinner F101S4"))
+ (lib (name "VLSI")(type "KiCad")(uri "${KIPRJMOD}/VLSI.kicad_sym")(options "")(descr "VLSI Solution audio codecs"))
+(lib (name "MP4_Audio")(type "KiCad")(uri "${KIPRJMOD}/MP4_Audio.kicad_sym")(options "")(descr "MP4 audio interface")))

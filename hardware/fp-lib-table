@@ -1,0 +1,4 @@
+(fp_lib_table
+	(lib (name "Allwinner")(type "KiCad")(uri "${KIPRJMOD}/Allwinner.pretty")(options "")(descr ""))
+
+(lib (name "MP4_Audio")(type "KiCad")(uri "${KIPRJMOD}/MP4_Audio.pretty")(options "")(descr "MP4 audio interface")))

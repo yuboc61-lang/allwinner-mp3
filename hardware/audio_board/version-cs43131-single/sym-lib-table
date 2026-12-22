@@ -1,0 +1,4 @@
+(sym_lib_table (version 7)
+(lib (name "DAC")(type "KiCad")(uri "${KIPRJMOD}/DAC.kicad_sym")(options "")(descr ""))
+(lib (name "MP4_Audio")(type "KiCad")(uri "${KIPRJMOD}/MP4_Audio.kicad_sym")(options "")(descr ""))
+)

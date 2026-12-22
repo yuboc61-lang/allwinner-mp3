@@ -1,4 +1,6 @@
 (sym_lib_table (version 7)
 (lib (name "Allwinner")(type "KiCad")(uri "${KIPRJMOD}/Allwinner.kicad_sym")(options "")(descr ""))
 (lib (name "WillSemi")(type "KiCad")(uri "${KIPRJMOD}/WillSemi.kicad_sym")(options "")(descr ""))
+
+(lib (name "BatteryMgmt")(type "KiCad")(uri "${KIPRJMOD}/BatteryMgmt.kicad_sym")(options "")(descr ""))
 )

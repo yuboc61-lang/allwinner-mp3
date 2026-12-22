@@ -1,6 +1,7 @@
 # Documentation and build artifacts
 doc/
 build/
+refer/
 
 # KiCad local settings, locks, history and auto-saves
 *.kicad_prl

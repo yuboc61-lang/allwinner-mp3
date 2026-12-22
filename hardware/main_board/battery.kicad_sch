@@ -1,4 +1,190 @@
-(kicad_sch(version 20260306)(generator "eeschema")(uuid "8dcabeba-c739-4118-a78d-26e69d255ee3")(paper "A4")(title_block(title "main_board   /   battery"))(lib_symbols  (symbol "Connector:TestPoint"
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "8dcabeba-c739-4118-a78d-26e69d255ee3")(paper "A3")(title_block(title "main_board   /   battery"))(lib_symbols  (symbol "Connector_Generic:Conn_01x03"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 0 -5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x03_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+(symbol "Connector:TestPoint"
 		(pin_numbers
 			(hide yes)
 		)
@@ -121,20 +307,44 @@
 		)
 		(embedded_fonts no))
 )
-(text "Battery interface"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "fd1cb7c0-f6c0-4b64-b32b-9c4489ea8494"))
-(text "Connector, protection and cell specifications pending."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "8b898e66-42de-45b0-b01f-0898101812f7"))
-(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "f9edac52-1b17-4de2-9efc-f10b17a50de3")
- (property "Reference" "TP16"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
- (property "Value" "VBAT"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
- (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
- (pin "1"(uuid "140eb83e-71b3-471d-9efc-145145e52b1e"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP16")(unit 1)))))
-(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "170af9d9-fdc3-4669-a743-ae700b033465"))
-(hierarchical_label "VBAT"(shape passive)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "5d018e12-fc3c-42ed-86bc-099dd6583392"))
-(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "5a9d432e-1b0e-4ba0-9568-bc460ba057cf")
- (property "Reference" "TP17"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
- (property "Value" "GND"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
- (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
- (pin "1"(uuid "0b83aa54-9afa-486f-aabf-8295a258c12a"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP17")(unit 1)))))
-(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "0445fb8d-393b-4812-a7c6-e08c7a6fb331"))
-(hierarchical_label "GND"(shape passive)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "7af0e882-f0db-4898-9ad5-8f91ba1df3e6"))
+(text "Single-cell pack    /    VBAT, NTC and GND"(exclude_from_sim no)(at 39.37 35.56 0)(effects(font(size 2.4 2.4))(justify left))(uuid "65653052-3dd6-48e1-9c71-3455b9a5f90e"))
+(text "J7 optional. Verify pack polarity, NTC curve and current rating before fitting."(exclude_from_sim no)(at 39.37 48.26 0)(effects(font(size 1.4 1.4))(justify left))(uuid "5a414ff9-c3c6-4ec3-8207-ebebbcc36fe5"))
+(text "Use a protected pack with an integrated 10k 103AT-2 thermistor."(exclude_from_sim no)(at 39.37 57.15 0)(effects(font(size 1.4 1.4))(justify left))(uuid "68de9eb7-e517-40c4-a6c6-c3d11fff9532"))
+(symbol(lib_id "Connector_Generic:Conn_01x03")(at 194.31 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp yes)(uuid "15916030-93e6-4308-b117-32e983f6e5cc")
+ (property "Reference" "J7"(at 189.23 92.71 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "BM03B-GHS-TBT"(at 189.23 95.25 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"(at 194.31 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "8b544706-2cd1-45db-a336-6c74b8f6cdeb"))(pin "2"(uuid "bdb268b6-3e65-4d6c-ad9e-79e9c274af3d"))(pin "3"(uuid "b9a0ee0e-6562-496e-8365-b83dcf4ec003"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "J7")(unit 1)))))
+(symbol(lib_id "Connector:TestPoint")(at 119.38 82.55 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "9fae6155-e7c6-465c-8fa2-3416793f4ced")
+ (property "Reference" "TP16"(at 123.19 78.74 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VBAT"(at 123.19 81.28 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 119.38 82.55 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "a507fee7-61f3-4747-af8e-61d467e9efb6"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP16")(unit 1)))))
+(hierarchical_label "VBAT"(shape passive)(at 71.12 82.55 180)(effects(font(size 1.016 1.016))(justify right))(uuid "ca93ab07-9af3-4508-970f-176d8dd3429e"))
+(wire(pts(xy 71.12 82.55)(xy 119.38 82.55))(stroke(width 0)(type default))(uuid "13196131-678d-4195-aac3-705847b2ab5c"))
+(wire(pts(xy 119.38 82.55)(xy 167.64 82.55))(stroke(width 0)(type default))(uuid "2d72ff5b-d707-42ea-b061-8d2373fd6dcc"))
+(junction(at 119.38 82.55)(diameter 0)(color 0 0 0 0)(uuid "3e96a839-4e70-446a-8363-61dd8c76dacf"))
+(wire(pts(xy 167.64 82.55)(xy 167.64 102.87))(stroke(width 0)(type default))(uuid "c94a0f5d-ebe1-420b-952f-7b4091203c33"))
+(wire(pts(xy 167.64 102.87)(xy 189.23 102.87))(stroke(width 0)(type default))(uuid "5d4ea9e4-b242-4766-bd1f-6f4ae639aec5"))
+(symbol(lib_id "Connector:TestPoint")(at 119.38 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "075223aa-7969-4110-82bd-1341adeeeeea")
+ (property "Reference" "TP29"(at 123.19 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "BAT_NTC"(at 123.19 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 119.38 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "e005262f-de57-43bd-9837-dc2367de675b"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP29")(unit 1)))))
+(hierarchical_label "BAT_NTC"(shape passive)(at 71.12 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "b878b7fc-59c3-4b79-8fbb-d06c116cae99"))
+(wire(pts(xy 71.12 105.41)(xy 119.38 105.41))(stroke(width 0)(type default))(uuid "da0e4cf6-2ce4-48fc-aadc-ad12d48717c8"))
+(wire(pts(xy 119.38 105.41)(xy 167.64 105.41))(stroke(width 0)(type default))(uuid "bdfba026-39b8-4d2d-8752-ffd657fafe58"))
+(junction(at 119.38 105.41)(diameter 0)(color 0 0 0 0)(uuid "0fdad255-284f-490a-a70b-94feb73b9ad3"))
+(wire(pts(xy 167.64 105.41)(xy 189.23 105.41))(stroke(width 0)(type default))(uuid "31adcd8a-0226-40a1-a31a-4c44f500777a"))
+(symbol(lib_id "Connector:TestPoint")(at 119.38 128.27 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "3a16b1cd-991c-428d-b5a4-93d1705a668a")
+ (property "Reference" "TP17"(at 123.19 124.46 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "GND"(at 123.19 127.00 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 119.38 128.27 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "c577aafb-4bf3-4883-878b-a612e88e9057"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP17")(unit 1)))))
+(hierarchical_label "GND"(shape passive)(at 71.12 128.27 180)(effects(font(size 1.016 1.016))(justify right))(uuid "7b9e0b35-b976-4558-acd9-6b3e004c7e23"))
+(wire(pts(xy 71.12 128.27)(xy 119.38 128.27))(stroke(width 0)(type default))(uuid "7e5e3d74-c53b-4a55-8244-6112ebaff519"))
+(wire(pts(xy 119.38 128.27)(xy 167.64 128.27))(stroke(width 0)(type default))(uuid "9b325082-c4d1-45ea-a9ed-fa1b5e22d197"))
+(junction(at 119.38 128.27)(diameter 0)(color 0 0 0 0)(uuid "fb569266-e4b4-4dbf-b322-27fb38388d9a"))
+(wire(pts(xy 167.64 128.27)(xy 167.64 107.95))(stroke(width 0)(type default))(uuid "3967bd27-f7ce-429b-8df3-ee9fe4e6ce56"))
+(wire(pts(xy 167.64 107.95)(xy 189.23 107.95))(stroke(width 0)(type default))(uuid "81a6f5c1-a9e7-4548-baa0-24b9579f7687"))
 )

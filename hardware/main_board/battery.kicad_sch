@@ -1,0 +1,140 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "8dcabeba-c739-4118-a78d-26e69d255ee3")(paper "A4")(title_block(title "main_board   /   battery"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "Battery interface"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "fd1cb7c0-f6c0-4b64-b32b-9c4489ea8494"))
+(text "Connector, protection and cell specifications pending."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "8b898e66-42de-45b0-b01f-0898101812f7"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "f9edac52-1b17-4de2-9efc-f10b17a50de3")
+ (property "Reference" "TP16"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VBAT"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "140eb83e-71b3-471d-9efc-145145e52b1e"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP16")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "170af9d9-fdc3-4669-a743-ae700b033465"))
+(hierarchical_label "VBAT"(shape passive)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "5d018e12-fc3c-42ed-86bc-099dd6583392"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "5a9d432e-1b0e-4ba0-9568-bc460ba057cf")
+ (property "Reference" "TP17"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "GND"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "0b83aa54-9afa-486f-aabf-8295a258c12a"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/749070b1-5523-55bd-b131-ff79b95b85d2"(reference "TP17")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "0445fb8d-393b-4812-a7c6-e08c7a6fb331"))
+(hierarchical_label "GND"(shape passive)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "7af0e882-f0db-4898-9ad5-8f91ba1df3e6"))
+)

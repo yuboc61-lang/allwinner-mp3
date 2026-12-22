@@ -42,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../doc/F101_Datasheet_V0.90.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../doc/F101_Datasheet_V0.90.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

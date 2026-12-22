@@ -1,0 +1,160 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "9382ac6b-6597-491c-b04f-7241eb3c15d8")(paper "A4")(title_block(title "Debug | RISC-V JTAG"))(lib_symbols
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "RISC-V JTAG   /   PD0 to PD3"(exclude_from_sim no)(at 101.6 56 0)(effects(font(size 2 2))(justify left))(uuid "15043d61-4f13-4723-a4dd-b13c7883138e"))
+(symbol(lib_id "Connector:TestPoint")(at 162.56 76.2 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "1923d0d9-9bde-46dc-b683-52c68abdea3f")
+ (property "Reference" "TP1"(at 166.37 71.12 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TMS"(at 166.37 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"(at 162.56 76.2 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "0fe8d5d1-97cf-4661-8eef-2821623ef3a7"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/598df06d-f325-510c-8b5b-9fa3d3812631"(reference "TP1")(unit 1)))))
+(hierarchical_label "RJTAG_MS"(shape output)(at 120.65 76.2 180)(effects(font(size 1.016 1.016))(justify right))(uuid "b7f862ea-aef9-4e45-acc4-7ba5915dab2d"))
+(wire(pts(xy 120.65 76.2)(xy 162.56 76.2))(stroke(width 0)(type default))(uuid "44e3d78d-8723-44cd-b297-f22a2fd2b95b"))
+(text "PD0   /   U1.2"(exclude_from_sim no)(at 133.35 73.66 0)(effects(font(size 1.27 1.27))(justify left))(uuid "8b3f09e1-b950-4803-9550-ce3d6d47d530"))
+(symbol(lib_id "Connector:TestPoint")(at 162.56 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6092ad33-f848-4378-bb8e-3d855000a71f")
+ (property "Reference" "TP2"(at 166.37 86.36 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TDI"(at 166.37 88.90 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"(at 162.56 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "8611347f-d97a-4ef6-810e-78c6009b3b34"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/598df06d-f325-510c-8b5b-9fa3d3812631"(reference "TP2")(unit 1)))))
+(hierarchical_label "RJTAG_DI"(shape output)(at 120.65 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "74fa3048-8aa3-46d7-8de5-1d574fa9713d"))
+(wire(pts(xy 120.65 91.44)(xy 162.56 91.44))(stroke(width 0)(type default))(uuid "be8c58d0-f375-4171-bef5-5a60b47f37a9"))
+(text "PD1   /   U1.3"(exclude_from_sim no)(at 133.35 88.89999999999999 0)(effects(font(size 1.27 1.27))(justify left))(uuid "c5b5ae47-711b-4d45-a79f-756e3d9de139"))
+(symbol(lib_id "Connector:TestPoint")(at 162.56 106.68 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "927677d2-04ca-4aca-a0c6-7528164c4fdc")
+ (property "Reference" "TP3"(at 166.37 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TDO"(at 166.37 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"(at 162.56 106.68 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "91be5f46-9f61-40d6-b1e4-76f844510b0b"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/598df06d-f325-510c-8b5b-9fa3d3812631"(reference "TP3")(unit 1)))))
+(hierarchical_label "RJTAG_DO"(shape input)(at 120.65 106.68 180)(effects(font(size 1.016 1.016))(justify right))(uuid "ff9c17df-d107-415b-a085-6e90c80a165c"))
+(wire(pts(xy 120.65 106.68)(xy 162.56 106.68))(stroke(width 0)(type default))(uuid "83c97593-2361-4a17-98a3-22a57b528847"))
+(text "PD2   /   U1.4"(exclude_from_sim no)(at 133.35 104.14 0)(effects(font(size 1.27 1.27))(justify left))(uuid "157ecb1a-d7bf-444d-afb0-78f0ff330979"))
+(symbol(lib_id "Connector:TestPoint")(at 162.56 121.92 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "c743eee6-b366-4b4c-a4e6-569f7529b334")
+ (property "Reference" "TP4"(at 166.37 116.84 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TCK"(at 166.37 119.38 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.5mm"(at 162.56 121.92 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "b4005638-5375-4de2-b610-c0658de0373b"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/598df06d-f325-510c-8b5b-9fa3d3812631"(reference "TP4")(unit 1)))))
+(hierarchical_label "RJTAG_CK"(shape output)(at 120.65 121.92 180)(effects(font(size 1.016 1.016))(justify right))(uuid "230fd146-258d-48b7-ab14-7fa290956af5"))
+(wire(pts(xy 120.65 121.92)(xy 162.56 121.92))(stroke(width 0)(type default))(uuid "82e56b58-84d0-4683-ab6b-1d56c1031945"))
+(text "PD3   /   U1.5"(exclude_from_sim no)(at 133.35 119.38 0)(effects(font(size 1.27 1.27))(justify left))(uuid "4f4634e9-b679-4f31-9eaa-f90dedd68360"))
+(text "Function 7   /   Connect probe ground separately."(exclude_from_sim no)(at 101.6 139.7 0)(effects(font(size 1.27 1.27))(justify left))(uuid "1777101f-2dbe-4bd1-a7ee-d971939253aa"))
+
+)

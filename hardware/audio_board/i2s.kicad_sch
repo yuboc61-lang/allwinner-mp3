@@ -1,0 +1,161 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "e5298180-7231-4446-a085-6ec2ffa03144")(paper "A4")(title_block(title "audio_board   /   i2s"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "I2S0  /  expansion"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "63513ee1-2d9f-4b7b-94c1-eff3f9b56a43"))
+(text "Reserved for a future codec. DOUT and DIN are named from the main board."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "53429b25-efc9-4255-aee4-6f7a6c52db30"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "083f25a4-65e2-4d6d-89d9-5d640fccdada")
+ (property "Reference" "TP30"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "I2S_MCLK"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "2fe289bc-24d5-4624-a56e-20f698aefceb"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/579d8c80-c8fd-5f92-ad02-3e1f4fff2881"(reference "TP30")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "c90a2966-843d-4eaf-b0f3-bd22211d69ea"))
+(hierarchical_label "I2S_MCLK"(shape input)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "4b9ce23e-0912-4313-8f94-f3df2be1a4c7"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "8c3f4909-ad2d-4e7c-a2f8-299618cf8db7")
+ (property "Reference" "TP31"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "I2S_BCLK"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "5df0e229-a235-4138-9b66-2360bba268aa"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/579d8c80-c8fd-5f92-ad02-3e1f4fff2881"(reference "TP31")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "79c495d4-1a7d-472a-8dab-9ae4ef645b72"))
+(hierarchical_label "I2S_BCLK"(shape input)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "5dc501fd-e188-4b74-8808-915267caa9a2"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "86d0d631-bcfb-489b-807f-1a563d41cb49")
+ (property "Reference" "TP32"(at 142.24 87.63 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "I2S_LRCK"(at 142.24 90.17 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "ec8373f0-2b75-410b-b3b8-85a2169eeb5b"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/579d8c80-c8fd-5f92-ad02-3e1f4fff2881"(reference "TP32")(unit 1)))))
+(wire(pts(xy 96.52 91.44)(xy 137.16 91.44))(stroke(width 0)(type default))(uuid "31491dbf-a79f-4da6-bce0-1058c1545aa6"))
+(hierarchical_label "I2S_LRCK"(shape input)(at 96.52 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "667bd573-0aa3-4c87-be33-d2ff0b3a2674"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "52fd87cd-f696-4452-904c-8af1048852db")
+ (property "Reference" "TP33"(at 142.24 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "I2S_DOUT"(at 142.24 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "941912fe-ba9c-4706-ae39-bd7060491105"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/579d8c80-c8fd-5f92-ad02-3e1f4fff2881"(reference "TP33")(unit 1)))))
+(wire(pts(xy 96.52 105.41)(xy 137.16 105.41))(stroke(width 0)(type default))(uuid "398fd9b2-8224-4a47-89df-ce77514d017f"))
+(hierarchical_label "I2S_DOUT"(shape input)(at 96.52 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "ccafd8e4-d3e1-490a-b0c0-d6b30377e11c"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fd571fda-5204-4113-8e4d-f92e0889e774")
+ (property "Reference" "TP34"(at 142.24 115.57 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "I2S_DIN"(at 142.24 118.11 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 119.38 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "e1ece22e-f2f7-4713-915b-6c0d954afd68"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/579d8c80-c8fd-5f92-ad02-3e1f4fff2881"(reference "TP34")(unit 1)))))
+(wire(pts(xy 96.52 119.38)(xy 137.16 119.38))(stroke(width 0)(type default))(uuid "d1e3aa5f-3570-446d-94cb-a6d0d44e9f65"))
+(hierarchical_label "I2S_DIN"(shape output)(at 96.52 119.38 180)(effects(font(size 1.016 1.016))(justify right))(uuid "7114c1ed-5452-4e27-8a2e-692038358a1e"))
+)

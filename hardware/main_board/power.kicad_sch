@@ -1,0 +1,168 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "a0bdfd1e-b685-468c-a8a8-84e75be6a5d0")(paper "A4")(title_block(title "main_board   /   power"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "Power interfaces"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "f1c12b75-1513-41d3-9ef2-136be1263107"))
+(text "Reserved for charger and regulators. Pads are independent. No power conversion fitted."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "49c20156-c5d1-4fc9-b8f0-63bcbf3558fb"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fcb90ed6-b5eb-48d7-8f4f-36c6a8286934")
+ (property "Reference" "TP10"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VBUS_5V"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "3844fa22-2107-40f4-b2bf-972c8388f41d"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP10")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "18b30ae8-fc1d-4070-9c32-800ac15312a2"))
+(hierarchical_label "VBUS_5V"(shape passive)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "9e9ad6c6-b46b-45ee-9853-bd510ba6361d"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "9b5b4cff-77a6-475e-bcaa-4cc5331561f2")
+ (property "Reference" "TP11"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VBAT"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "1a115cf4-939b-4ccf-9572-b4330a3850f8"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP11")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "339390d0-d384-4757-83f6-69a4bd4f1ad4"))
+(hierarchical_label "VBAT"(shape passive)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "00069fff-d25c-4eb1-88dc-2bed86c69fa7"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fa5b946d-33f3-470d-9fb3-6c361d780887")
+ (property "Reference" "TP12"(at 142.24 87.63 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VCC_3V3"(at 142.24 90.17 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "9c3976d5-cf85-45c9-83cf-c6cc8bbaf924"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP12")(unit 1)))))
+(wire(pts(xy 96.52 91.44)(xy 137.16 91.44))(stroke(width 0)(type default))(uuid "fad38e02-6e07-40c9-8d2e-ea4a6cd9d984"))
+(hierarchical_label "VCC_3V3"(shape passive)(at 96.52 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "778c8149-6ec8-4dd2-84d4-151f696e847e"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "0f74894e-bf5b-4259-ac5b-90de76bb9848")
+ (property "Reference" "TP13"(at 142.24 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VDD_CORE_0V92"(at 142.24 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "aaf2a16a-cd4a-40e1-80ea-276d0afdb727"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP13")(unit 1)))))
+(wire(pts(xy 96.52 105.41)(xy 137.16 105.41))(stroke(width 0)(type default))(uuid "3873844a-4db3-46e1-80ce-ed709758a261"))
+(hierarchical_label "VDD_CORE_0V92"(shape passive)(at 96.52 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "46aba56a-5076-4b85-adfc-1cc97d4439e4"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "09466ea1-8a26-4c86-a359-f05570b1c298")
+ (property "Reference" "TP14"(at 142.24 115.57 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VCC_PSRAM_1V2"(at 142.24 118.11 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 119.38 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "1242d67c-9af1-4c57-a4b1-59f703e9051c"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP14")(unit 1)))))
+(wire(pts(xy 96.52 119.38)(xy 137.16 119.38))(stroke(width 0)(type default))(uuid "ccf1d4cd-6945-42c3-b024-b39d149d5912"))
+(hierarchical_label "VCC_PSRAM_1V2"(shape passive)(at 96.52 119.38 180)(effects(font(size 1.016 1.016))(justify right))(uuid "375720d7-12e4-4a04-8cdd-3e664315c6ba"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 133.35000000000002 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fa887140-1cd8-4a51-b0a2-c68de40ed54e")
+ (property "Reference" "TP15"(at 142.24 129.54 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VSYS"(at 142.24 132.08 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 133.35000000000002 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "b33e9e30-fc5e-4644-9445-80b2226ca923"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/3714cd97-b5a4-55bb-8cb7-11247d670b9f"(reference "TP15")(unit 1)))))
+(wire(pts(xy 96.52 133.35)(xy 137.16 133.35))(stroke(width 0)(type default))(uuid "405b73a3-ae63-4026-b42b-d0b1419a2ff7"))
+(hierarchical_label "VSYS"(shape passive)(at 96.52 133.35000000000002 180)(effects(font(size 1.016 1.016))(justify right))(uuid "f617de9b-05e2-4219-87c5-5d6a92b4eaab"))
+)

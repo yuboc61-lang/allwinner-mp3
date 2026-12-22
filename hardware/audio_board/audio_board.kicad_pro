@@ -492,7 +492,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "main.kicad_pro",
+    "filename": "audio_board.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -622,7 +622,7 @@
       "include_excluded_from_bom": true,
       "name": "Default Editing",
       "sort_asc": true,
-      "sort_field": "位号"
+      "sort_field": "\u4f4d\u53f7"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
@@ -660,9 +660,9 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "main.kicad_sch",
-        "name": "main",
-        "uuid": "a4b94c56-9aca-4b4c-ad94-4a82cf92f0ac"
+        "filename": "audio_board.kicad_sch",
+        "name": "audio_board",
+        "uuid": "fc448a43-3dcc-550f-b8de-4d50394a8c0f"
       }
     ],
     "used_designators": "",
@@ -670,24 +670,32 @@
   },
   "sheets": [
     [
-      "a4b94c56-9aca-4b4c-ad94-4a82cf92f0ac",
-      "main"
+      "fc448a43-3dcc-550f-b8de-4d50394a8c0f",
+      "audio_board"
     ],
     [
-      "d3045c19-0df0-4b7a-9e63-f0eeb186b349",
-      "mcu"
-    ],
-    [
-      "487ec84a-73a1-4780-a2c3-2c44c83e8083",
+      "11a183c8-a601-538c-97d6-c3391f7e7f63",
       "audio_codec"
     ],
     [
-      "35ff7773-4748-4555-9537-6846fc15738d",
+      "3a9e5985-b318-5cbc-81db-bee62805042b",
       "output"
     ],
     [
-      "b3cd2669-6f9f-54c7-a12b-98704b3cff6d",
-      "storage"
+      "579d8c80-c8fd-5f92-ad02-3e1f4fff2881",
+      "i2s"
+    ],
+    [
+      "41542ae3-9bd5-5802-a988-ed4deaa8c749",
+      "control"
+    ],
+    [
+      "38e26449-75c3-5844-b687-cff96846ef6b",
+      "audio_power"
+    ],
+    [
+      "f18ae9c1-4cbd-4f28-852a-c24ea3bb5cb5",
+      "input"
     ]
   ],
   "text_variables": {},

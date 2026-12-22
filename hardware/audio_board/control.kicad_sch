@@ -1,0 +1,182 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "1aae5f97-b094-48e2-9363-ea756801bcd2")(paper "A4")(title_block(title "audio_board   /   control"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "TWI1 and GPIO  /  expansion"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "a7230b83-da0f-44bb-9296-a415633b12b6"))
+(text "TWI pull-ups are on the main board. Leave unused inputs configured with appropriate bias."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "a8f45d40-a7a0-46ff-a428-ee76cf833036"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "417115c0-9d6e-4e23-820f-2bf62f26a1dd")
+ (property "Reference" "TP35"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TWI_SCL"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "ab90ecc9-6053-49ca-b1be-b08ecc71536d"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP35")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "a8bd118b-4519-4f2a-a3f1-ac9c1909a601"))
+(hierarchical_label "TWI_SCL"(shape input)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "427c77de-2621-4d39-b2a4-9c42e1c83e4b"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "2a60b5f2-2311-4e97-ae31-3deb67f6d20e")
+ (property "Reference" "TP36"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "TWI_SDA"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "a113b687-68ed-4bf9-aa5d-8aec7b51f9ea"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP36")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "b7f9610c-4a21-4f9c-9b3f-ae0349f98083"))
+(hierarchical_label "TWI_SDA"(shape bidirectional)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "f1292089-30fd-4983-bbde-e43c3d9d6e23"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "1ab1b727-c30d-4e40-a6f0-d93a17e949d0")
+ (property "Reference" "TP37"(at 142.24 87.63 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "DAC_RESET_N"(at 142.24 90.17 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "62f6f208-1cdb-4f2a-80ef-58170537c4f6"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP37")(unit 1)))))
+(wire(pts(xy 96.52 91.44)(xy 137.16 91.44))(stroke(width 0)(type default))(uuid "e72653c7-00b7-4560-8438-91b088ccd0ac"))
+(hierarchical_label "DAC_RESET_N"(shape input)(at 96.52 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "81f1b3c5-31db-43a6-a8c9-03fb5a8d6df8"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "69a7e31f-3c03-40d2-9772-6426aefc24c2")
+ (property "Reference" "TP38"(at 142.24 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "DAC_INT_L_N"(at 142.24 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "f9abfae3-80ae-4a6e-b792-2c3440a61041"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP38")(unit 1)))))
+(wire(pts(xy 96.52 105.41)(xy 137.16 105.41))(stroke(width 0)(type default))(uuid "c3ae8541-a1d8-43be-bfe6-40ff79a56cc1"))
+(hierarchical_label "DAC_INT_L_N"(shape output)(at 96.52 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "fbea2997-579d-456e-aa77-ad2f655f492f"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6dedfc6e-f039-415a-b18f-cf113175e18f")
+ (property "Reference" "TP39"(at 142.24 115.57 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "DAC_INT_R_N"(at 142.24 118.11 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 119.38 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "8d7ba147-4802-4613-be9b-72970d01c36b"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP39")(unit 1)))))
+(wire(pts(xy 96.52 119.38)(xy 137.16 119.38))(stroke(width 0)(type default))(uuid "a341e5a8-437e-4329-b23e-6db9dc64b4f2"))
+(hierarchical_label "DAC_INT_R_N"(shape output)(at 96.52 119.38 180)(effects(font(size 1.016 1.016))(justify right))(uuid "65805b31-babc-4722-9c01-b9a699e0828c"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 133.35000000000002 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "6cb13333-fa8b-473a-b306-7dc603a4e4ad")
+ (property "Reference" "TP40"(at 142.24 129.54 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "AMP_EN"(at 142.24 132.08 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 133.35000000000002 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "15217d83-517e-4aa7-a9a0-20152fec4f56"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP40")(unit 1)))))
+(wire(pts(xy 96.52 133.35)(xy 137.16 133.35))(stroke(width 0)(type default))(uuid "fa17ff98-6e40-4401-b4da-ff2105383049"))
+(hierarchical_label "AMP_EN"(shape input)(at 96.52 133.35000000000002 180)(effects(font(size 1.016 1.016))(justify right))(uuid "d5c8be7d-caa3-4717-b850-a886fe49ea7a"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 147.32 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "32cc2aee-6fba-44e6-a505-30be032e30ef")
+ (property "Reference" "TP41"(at 142.24 143.51 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "AUDIO_PWR_EN"(at 142.24 146.05 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 147.32 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "87f7a970-4de7-4d43-90e1-1975b35df6dc"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP41")(unit 1)))))
+(wire(pts(xy 96.52 147.32)(xy 137.16 147.32))(stroke(width 0)(type default))(uuid "8efc9e75-9460-4a9d-8b2a-a1349a37c4d6"))
+(hierarchical_label "AUDIO_PWR_EN"(shape input)(at 96.52 147.32 180)(effects(font(size 1.016 1.016))(justify right))(uuid "144381c1-069c-4a73-8fd3-61e2494d7510"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 161.29000000000002 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "9d09d9f1-1d6c-4ff6-bf58-6d64f2fd19ab")
+ (property "Reference" "TP42"(at 142.24 157.48 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "HP_DET_44_N"(at 142.24 160.02 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 161.29000000000002 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "c3c76d99-2d1f-4ebf-aaff-6550b9bce362"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/41542ae3-9bd5-5802-a988-ed4deaa8c749"(reference "TP42")(unit 1)))))
+(wire(pts(xy 96.52 161.29)(xy 137.16 161.29))(stroke(width 0)(type default))(uuid "df2d37b2-f844-4b9f-935b-e0913b21e90d"))
+(hierarchical_label "HP_DET_44_N"(shape output)(at 96.52 161.29000000000002 180)(effects(font(size 1.016 1.016))(justify right))(uuid "57ef4887-1f9b-4079-9d13-9b74d8351fd0"))
+)

@@ -1,0 +1,161 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "cfd17558-fbd2-43c1-8a00-d2c412e94eaf")(paper "A4")(title_block(title "audio_board   /   audio_power"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "Audio power interfaces"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "668600c5-b6c7-45c9-895f-e05c98bc9e9b"))
+(text "Local regulators pending. VSYS does not directly supply the amplifier or the codec."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "33321524-99f6-417e-b2ff-75b2948ef045"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "fc4cbd02-ae94-4a2d-b34a-051456e0e7f3")
+ (property "Reference" "TP43"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VSYS"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "c51cf551-b1ca-4648-a781-64701e3fe9b6"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/38e26449-75c3-5844-b687-cff96846ef6b"(reference "TP43")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "52831361-ead2-4a5b-989c-ed68780a406b"))
+(hierarchical_label "VSYS"(shape passive)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "d04ca3ab-fd39-4461-a51e-1c2eb4dd0b49"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "37e92e89-df30-4526-8a39-78b36875a76f")
+ (property "Reference" "TP44"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "VCC_3V3"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "cd6f6cf8-1d77-4760-93f6-235d0518f14a"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/38e26449-75c3-5844-b687-cff96846ef6b"(reference "TP44")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "4e94bd09-ab8a-49de-9b76-e8effacc8e02"))
+(hierarchical_label "VCC_3V3"(shape passive)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "ced573b6-dd3a-4d00-80ce-505936cd951c"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "7a4c03c0-7088-4125-a035-c9be84668a03")
+ (property "Reference" "TP45"(at 142.24 87.63 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "AVDD"(at 142.24 90.17 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "7e84ddfa-2f42-4ccf-a7da-7b296498ce78"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/38e26449-75c3-5844-b687-cff96846ef6b"(reference "TP45")(unit 1)))))
+(wire(pts(xy 96.52 91.44)(xy 137.16 91.44))(stroke(width 0)(type default))(uuid "6f7d6fd0-7519-4cf4-a75d-f6ab06f11683"))
+(hierarchical_label "AVDD"(shape passive)(at 96.52 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "e4688f6f-d46b-41fc-8c57-4e9e9622485b"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "55fa44b4-69fa-49c4-a05e-f244f45ad56e")
+ (property "Reference" "TP46"(at 142.24 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "CVDD_1V8"(at 142.24 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "ad024acc-f724-422f-afeb-bc40504ad2c5"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/38e26449-75c3-5844-b687-cff96846ef6b"(reference "TP46")(unit 1)))))
+(wire(pts(xy 96.52 105.41)(xy 137.16 105.41))(stroke(width 0)(type default))(uuid "80a7a359-6c62-496a-a746-c74fd71c3c8d"))
+(hierarchical_label "CVDD_1V8"(shape passive)(at 96.52 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "7712f626-21cb-4951-abf3-5dd368f89c0b"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "80650750-526a-4395-b2a3-ee7d8616e62b")
+ (property "Reference" "TP47"(at 142.24 115.57 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "AMP_5V"(at 142.24 118.11 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 119.38 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "1bea4ee9-dba1-4059-b6c0-d2cff75ef25f"))(instances(project "audio_board"(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/38e26449-75c3-5844-b687-cff96846ef6b"(reference "TP47")(unit 1)))))
+(wire(pts(xy 96.52 119.38)(xy 137.16 119.38))(stroke(width 0)(type default))(uuid "647cfd29-3c5d-4e7b-bbc2-53072beffc3e"))
+(hierarchical_label "AMP_5V"(shape passive)(at 96.52 119.38 180)(effects(font(size 1.016 1.016))(justify right))(uuid "444bfd27-8632-4e34-b756-ad4c4dbabd5d"))
+)

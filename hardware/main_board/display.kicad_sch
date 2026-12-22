@@ -1,0 +1,168 @@
+(kicad_sch(version 20260306)(generator "eeschema")(uuid "aa19dfbc-0e7b-4a12-b94a-c0388cdfee28")(paper "A4")(title_block(title "main_board   /   display"))(lib_symbols  (symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no))
+)
+(text "Display interface"(exclude_from_sim no)(at 50.8 38.1 0)(effects(font(size 2.54 2.54))(justify left))(uuid "dd394dcd-8dec-4a56-b76f-6c2c59a74fb3"))
+(text "PD12 to PD17 reserved. Confirm pin functions, supply and backlight with the selected panel."(exclude_from_sim no)(at 50.8 46.99 0)(effects(font(size 1.5 1.5))(justify left))(uuid "67589f97-60d0-4c60-8d76-5079baca0363"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 63.5 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "df5b1609-dc4d-4fe8-9fb8-d6de283037c8")
+ (property "Reference" "TP18"(at 142.24 59.69 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD12"(at 142.24 62.23 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 63.5 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "f0d8239e-2a7c-454e-9977-0061efadf2ce"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP18")(unit 1)))))
+(wire(pts(xy 96.52 63.5)(xy 137.16 63.5))(stroke(width 0)(type default))(uuid "215f226e-cb3b-4519-ade7-ce0baa6e2998"))
+(hierarchical_label "LCD_PD12"(shape bidirectional)(at 96.52 63.5 180)(effects(font(size 1.016 1.016))(justify right))(uuid "f817c3c6-474b-4e47-a637-5ee1aa80c117"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 77.47 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "bcd0f4dd-fa81-4130-97fd-07edd3a47ea1")
+ (property "Reference" "TP19"(at 142.24 73.66 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD13"(at 142.24 76.20 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 77.47 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "b93d48a2-dfc4-4072-a94f-1395d0cfebfc"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP19")(unit 1)))))
+(wire(pts(xy 96.52 77.47)(xy 137.16 77.47))(stroke(width 0)(type default))(uuid "c0980de8-ecf3-4840-bcf1-1c0200ef1974"))
+(hierarchical_label "LCD_PD13"(shape bidirectional)(at 96.52 77.47 180)(effects(font(size 1.016 1.016))(justify right))(uuid "ed57330d-2a15-43d5-967d-612a64edcd70"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 91.44 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "dea96f18-230d-4221-bc4d-7bf78a8a7384")
+ (property "Reference" "TP20"(at 142.24 87.63 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD14"(at 142.24 90.17 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 91.44 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "0385542d-fe3e-4251-b54f-6fd6c3a0b867"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP20")(unit 1)))))
+(wire(pts(xy 96.52 91.44)(xy 137.16 91.44))(stroke(width 0)(type default))(uuid "1909510a-1cfb-41eb-b500-151cc58c191b"))
+(hierarchical_label "LCD_PD14"(shape bidirectional)(at 96.52 91.44 180)(effects(font(size 1.016 1.016))(justify right))(uuid "f7114ae6-9e89-4b29-b6e1-6c7fa527a922"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 105.41 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "28d0ae5c-69c9-47e8-9ed5-6989350a03be")
+ (property "Reference" "TP21"(at 142.24 101.6 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD15"(at 142.24 104.14 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 105.41 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "9d92cdc5-490c-4767-9895-1b3cb8547b4c"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP21")(unit 1)))))
+(wire(pts(xy 96.52 105.41)(xy 137.16 105.41))(stroke(width 0)(type default))(uuid "710a98f6-d590-4d3a-a8dc-63c3d61ebe81"))
+(hierarchical_label "LCD_PD15"(shape bidirectional)(at 96.52 105.41 180)(effects(font(size 1.016 1.016))(justify right))(uuid "696b7dce-4ec3-45d5-b7d5-6409080c3072"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 119.38 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "0c30f6b0-e895-43fa-921f-1d7f0e4ae0c5")
+ (property "Reference" "TP22"(at 142.24 115.57 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD16"(at 142.24 118.11 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 119.38 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "47e707e3-6aab-416a-9b80-86f0d7eff009"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP22")(unit 1)))))
+(wire(pts(xy 96.52 119.38)(xy 137.16 119.38))(stroke(width 0)(type default))(uuid "6ad91dfb-617a-4cc0-bc28-c665ab9e9b5f"))
+(hierarchical_label "LCD_PD16"(shape bidirectional)(at 96.52 119.38 180)(effects(font(size 1.016 1.016))(justify right))(uuid "87657c82-312d-4315-b225-094958adbf62"))
+(symbol(lib_id "Connector:TestPoint")(at 137.16 133.35000000000002 0)(unit 1)(in_bom yes)(on_board yes)(dnp no)(uuid "503ba301-aab8-4b60-917f-738a39d60c29")
+ (property "Reference" "TP23"(at 142.24 129.54 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Value" "LCD_PD17"(at 142.24 132.08 0)(effects(font(size 1.016 1.016))(justify left)))
+ (property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"(at 137.16 133.35000000000002 0)(hide yes)(effects(font(size 1.016 1.016))))
+ (pin "1"(uuid "7907cd9c-7dd2-48fd-a593-b7b0a37e4e5e"))(instances(project "main_board"(path "/f6418956-4869-543a-b33e-c1fd9cc11e4f/20005d3a-7cc7-5d15-b72c-6128ff27ffad"(reference "TP23")(unit 1)))))
+(wire(pts(xy 96.52 133.35)(xy 137.16 133.35))(stroke(width 0)(type default))(uuid "5a8babd7-d894-4210-b776-2ccf6db964a7"))
+(hierarchical_label "LCD_PD17"(shape bidirectional)(at 96.52 133.35000000000002 180)(effects(font(size 1.016 1.016))(justify right))(uuid "2fd34049-390d-447a-b539-f2a2659a1f3b"))
+)

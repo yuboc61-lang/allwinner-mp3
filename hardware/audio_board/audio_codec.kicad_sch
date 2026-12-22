@@ -39,7 +39,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../doc/vs1053.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../../doc/vs1053.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -993,7 +993,7 @@
 			)
 		)
 	)
-	(property "Datasheet" "${KIPRJMOD}/../doc/vs1053.pdf"
+	(property "Datasheet" "${KIPRJMOD}/../../doc/vs1053.pdf"
 		(at 147.32 101.6 0)
 		(show_name no)
 		(do_not_autoplace no)
@@ -1160,8 +1160,8 @@
 			(uuid "0bf5e563-79a8-45e5-b25b-64b892c5536d")
 		)
 		(instances
-			(project "main"
-				(path "/a4b94c56-9aca-4b4c-ad94-4a82cf92f0ac/487ec84a-73a1-4780-a2c3-2c44c83e8083"
+			(project "audio_board"
+				(path "/fc448a43-3dcc-550f-b8de-4d50394a8c0f/11a183c8-a601-538c-97d6-c3391f7e7f63"
 					(reference "U2")
 					(unit 1)
 				)
@@ -1336,4 +1336,37 @@
 
 (wire(pts(xy 135.89 60.96)(xy 135.89 50.8))(stroke(width 0)(type default))(uuid "747be36b-6933-4ce8-9f6b-81d0dedde6aa"))
 (global_label "GND"(shape passive)(at 135.89 50.8 90)(effects(font(size 1.016 1.016))(justify left))(uuid "675d788b-5b4c-4b62-86ef-079945ca0c42"))
+
+(wire(pts(xy 106.68 95.25)(xy 99.06 95.25))(stroke(width 0)(type default))(uuid "3edde0a3-24f6-4ad2-8eb2-6f1c173747c5"))
+(global_label "GND"(shape passive)(at 99.06 95.25 180)(effects(font(size 1.016 1.016))(justify right))(uuid "f7ef8751-8c17-42fd-84f0-dd95d580ee10"))
+(wire(pts(xy 106.68 97.79)(xy 99.06 97.79))(stroke(width 0)(type default))(uuid "b7400257-128d-4bf5-837d-ccd9e1d75be5"))
+(global_label "CVDD_1V8"(shape passive)(at 99.06 97.79 180)(effects(font(size 1.016 1.016))(justify right))(uuid "b8a5198e-f997-45f7-aad4-956f12df8fdd"))
+(wire(pts(xy 106.68 100.33)(xy 99.06 100.33))(stroke(width 0)(type default))(uuid "784f17ce-ed63-4d9c-b084-538d6f32efc4"))
+(global_label "VCC_3V3"(shape passive)(at 99.06 100.33 180)(effects(font(size 1.016 1.016))(justify right))(uuid "074b29f4-d602-4a42-86e7-6aa11165ae18"))
+(wire(pts(xy 106.68 102.87)(xy 99.06 102.87))(stroke(width 0)(type default))(uuid "3d07fd2e-11ad-4b27-911f-da198783aa51"))
+(global_label "CVDD_1V8"(shape passive)(at 99.06 102.87 180)(effects(font(size 1.016 1.016))(justify right))(uuid "9ccfbf1d-76e2-4685-9f71-6a6fd1b37d83"))
+(wire(pts(xy 135.89 142.24)(xy 135.89 151.13))(stroke(width 0)(type default))(uuid "c1dd8108-99ff-40a2-855f-7891ccd08157"))
+(global_label "VCC_3V3"(shape passive)(at 135.89 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "4a82f8f5-8275-4b6d-a494-6b35ec584c04"))
+(wire(pts(xy 140.97 142.24)(xy 140.97 151.13))(stroke(width 0)(type default))(uuid "de45a9d9-5d1b-426d-88b0-a53dfb84da5f"))
+(global_label "GND"(shape passive)(at 140.97 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "33d17ad5-97aa-4103-8818-ece142c873cf"))
+(wire(pts(xy 148.59 142.24)(xy 148.59 151.13))(stroke(width 0)(type default))(uuid "6a9ab38d-a84a-460c-a5e3-1c7db984fbb5"))
+(global_label "VCC_3V3"(shape passive)(at 148.59 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "71101d3b-a430-42ec-9445-def686f3ed57"))
+(wire(pts(xy 151.13 142.24)(xy 151.13 151.13))(stroke(width 0)(type default))(uuid "88f604c0-1c21-4be4-a01c-750425d85402"))
+(global_label "GND"(shape passive)(at 151.13 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "66500182-1b72-4d5d-9889-2b4e11656805"))
+(wire(pts(xy 153.67 142.24)(xy 153.67 151.13))(stroke(width 0)(type default))(uuid "0cbcc682-bdce-4dfa-95a1-262d9139861d"))
+(global_label "GND"(shape passive)(at 153.67 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "054a3193-18ae-401d-b7d5-248f826d00d1"))
+(wire(pts(xy 156.21 142.24)(xy 156.21 151.13))(stroke(width 0)(type default))(uuid "bb5b5908-4195-44af-b1f8-b6f69f3800b4"))
+(global_label "GND"(shape passive)(at 156.21 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "ef65d89f-dbac-4bad-b218-643f57fe3a15"))
+(wire(pts(xy 161.29 142.24)(xy 161.29 151.13))(stroke(width 0)(type default))(uuid "1c9b5836-838e-45c6-a873-d1a506852c7f"))
+(global_label "CVDD_1V8"(shape passive)(at 161.29 151.13 270)(effects(font(size 1.016 1.016))(justify right))(uuid "06421c5a-55de-49b9-a1f0-df79a2391cc6"))
+(wire(pts(xy 187.96 100.33)(xy 195.58 100.33))(stroke(width 0)(type default))(uuid "ce78b3d0-5e7b-4955-9299-95a25cad3849"))
+(global_label "CVDD_1V8"(shape passive)(at 195.58 100.33 0)(effects(font(size 1.016 1.016))(justify left))(uuid "bf639e39-fe5f-44d9-a091-7cbecc98abb9"))
+(wire(pts(xy 187.96 90.17)(xy 195.58 90.17))(stroke(width 0)(type default))(uuid "ef1e3622-6551-4f16-bad1-b4aee6ce529c"))
+(global_label "GND"(shape passive)(at 195.58 90.17 0)(effects(font(size 1.016 1.016))(justify left))(uuid "2a330524-7a71-480c-b0b9-a86c5ff20381"))
+(wire(pts(xy 158.75 60.96)(xy 158.75 53.34))(stroke(width 0)(type default))(uuid "6c3abba2-a680-4034-becb-903fc49d20c4"))
+(global_label "AVDD"(shape passive)(at 158.75 53.34 90)(effects(font(size 1.016 1.016))(justify left))(uuid "efd79f71-427a-4379-9508-5ffb70520df0"))
+(wire(pts(xy 146.05 60.96)(xy 146.05 53.34))(stroke(width 0)(type default))(uuid "ca5598bc-31cd-49f0-b91c-16b8f42d5ae1"))
+(global_label "AVDD"(shape passive)(at 146.05 53.34 90)(effects(font(size 1.016 1.016))(justify left))(uuid "9d1bcdd4-18e0-4903-b1b3-43be350b7363"))
+(wire(pts(xy 140.97 60.96)(xy 140.97 53.34))(stroke(width 0)(type default))(uuid "b906a1b7-2faf-4748-9368-bba1767bba85"))
+(global_label "AVDD"(shape passive)(at 140.97 53.34 90)(effects(font(size 1.016 1.016))(justify left))(uuid "78f45f13-e23d-47a7-870f-f0cfa5b65208"))
 )
